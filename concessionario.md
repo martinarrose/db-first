@@ -3,16 +3,19 @@
 - marca: VARCHAR(100)
 - modello: VARCHAR(100)
 - anno_immatricolazione: YEAR
+- codice_immatricolazione: SMALLINT
+- codice_telaio: VARCHAR(10)
 - colore: VARCHAR(100)
 - carburante: SMALLINT //0 diesel, 1 benzina, 3 automatico ecc...
 - cilindrata: SMALLINT
 - stato: SMALLINT // 0 distrutta, ecc... 10 ottimo stato
 - kilometri_percorsi: MEDIUMINT
 - cambio: SMALLINT //0=manuale ad H, 1 manuale sequenziale, 2 autimatico ecc...
-- numero porte: TINYINT
-- descrizione auto: TEXT
+- numero_porte: TINYINT
+- descrizione_auto: TEXT
 - prezzo: MEDIUMINT
-- peso in kg: SMALLINT
-- sinistro stradale: BOOLEAN ( 🐥)
-- descrizione sinistro stradale: TEXT
-- ruota di scorta: BOOLEAN
+- peso_in kg: SMALLINT
+- sinistro_stradale: BOOLEAN ( 🐥)
+- descrizione_sinistro stradale: TEXT
+- ruota_di_scorta: BOOLEAN
+- targa: SMALLINT
