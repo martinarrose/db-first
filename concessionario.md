@@ -1,21 +1,22 @@
 # table name: concessionario_di_auto_usate
 
-- marca: VARCHAR(100)
-- modello: VARCHAR(100)
-- anno_immatricolazione: YEAR
+- id: BIGINT auto_increment NOT NULL
+- marca: VARCHAR(100) NOT NULL
+- modello: VARCHAR(100) NOT NULL
+- anno_immatricolazione: YEAR NOT NULL
 - codice_immatricolazione: SMALLINT
-- codice_telaio: VARCHAR(10)
-- colore: VARCHAR(100)
-- carburante: SMALLINT //0 diesel, 1 benzina, 3 automatico ecc...
+- codice_telaio: VARCHAR(10) NOT NULL
+- colore: VARCHAR(100) NULL
+- carburante: SMALLINT //0 diesel, 1 benzina, 3 automatico ecc... NOT NULL
 - cilindrata: SMALLINT
-- stato: SMALLINT // 0 distrutta, ecc... 10 ottimo stato
-- kilometri_percorsi: MEDIUMINT
-- cambio: SMALLINT //0=manuale ad H, 1 manuale sequenziale, 2 autimatico ecc...
-- numero_porte: TINYINT
-- descrizione_auto: TEXT
-- prezzo: MEDIUMINT
-- peso_in kg: SMALLINT
-- sinistro_stradale: BOOLEAN ( 🐥)
-- descrizione_sinistro stradale: TEXT
-- ruota_di_scorta: BOOLEAN
-- targa: SMALLINT
+- stato: SMALLINT // 0 distrutta, ecc... 10 ottimo stato NOT NULL
+- kilometri_percorsi: MEDIUMINT NOT NULL
+- cambio: SMALLINT //0=manuale ad H, 1 manuale sequenziale, 2 autimatico ecc... NULL
+- numero_porte: TINYINT NULL
+- descrizione_auto: TEXT NOT NULL
+- prezzo: DECIMAL (10,2) NOT NULL
+- peso_in kg: SMALLINT NULL
+- sinistro_stradale: BOOLEAN ( 🐥) NOT NULL
+- descrizione_sinistro stradale: TEXT NULL
+- ruota_di_scorta: BOOLEAN NULL
+- targa: SMALLINT NULL
